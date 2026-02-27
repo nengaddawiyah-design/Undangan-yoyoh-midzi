@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan Yoyoh & Tarmizi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f8f4;
+    color: #2e3d2f;
+    text-align: center;
+}
+.container {
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: auto;
+}
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+h2 {
+    font-weight: 400;
+}
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+.divider {
+    width: 60px;
+    height: 3px;
+    background: #6b8e6b;
+    margin: 15px auto;
+}
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+audio {
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h2>
+    <p>Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+
+    <div class="card">
+        <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+
+        <h1>Yoyoh Herawati</h1>
+        <p>Putri dari<br>
+        Bpk. Dadang Hermawan<br>
+        &<br>
+        Ibu Eka Damayanti</p>
+
+        <div class="divider"></div>
+
+        <h1>&</h1>
+
+        <div class="divider"></div>
+
+        <h1>Muhamad Tarmizi Taher</h1>
+        <p>Putra dari<br>
+        H. Iim Imron<br>
+        &<br>
+        Hj. Hasanah</p>
+    </div>
+
+    <div class="card">
+        <h2>Akad Nikah</h2>
+        <p><strong>Minggu, 12 April 2026</strong></p>
+        <p>08.00 - 10.00 WIB</p>
+    </div>
+
+    <div class="card">
+        <h2>Resepsi</h2>
+        <p><strong>Minggu, 12 April 2026</strong></p>
+        <p>10.00 WIB - Selesai</p>
+    </div>
+
+    <div class="card">
+        <h2>Lokasi</h2>
+        <p>
+        Kp. Kumambang RT 07 / RW 05<br>
+        Ds. Rahayu, Kec. Margaasih<br>
+        Kab. Bandung
+        </p>
+    </div>
+
+    <div class="card">
+        <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+        <p>Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+    </div>
+
+    <audio controls autoplay loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung audio.
+    </audio>
+
+    <div class="footer">
+        © 2026 Yoyoh & Tarmizi Wedding
+    </div>
+
+</div>
+
+</body>
+</html>
